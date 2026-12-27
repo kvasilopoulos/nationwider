@@ -12,3 +12,7 @@
 ^CRAN-RELEASE$
 ^data-raw$
 ^excel$
+^tasks$
+^CLAUDE\.md$
+^wiki$
+^knowledge$

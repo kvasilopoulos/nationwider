@@ -1,0 +1,30 @@
+---
+title: nationwider
+type: project
+status: active
+created: 2026-12-27
+updated: 2026-12-27
+sources: []
+tags: [project, tool]
+verified_commit: ab26df18b63930e196bb061a6486a396ba3f8066
+files: [DESCRIPTION, R, data-raw, .github/workflows]
+---
+# nationwider
+
+R package on CRAN that downloads Nationwide's UK house price index workbooks as tidy tibbles.
+
+## Stack
+R, with httr, readxl, tidyr and zoo. No API key. Imports: `DESCRIPTION`.
+
+## Run and test
+`devtools::load_all()`, `devtools::test()`, `devtools::check()`, `devtools::document()`. Most tests need the network. CI is GitHub Actions from the r-lib/actions v2 templates (`.github/workflows/`).
+
+## Layout
+- `R/` `ntwd_get(id)` picks a reader by dataset id; `ntwd_dataset` (internal data) holds the ids and download links
+- `data-raw/` builds that list
+- The pkgdown site is deployed to `gh-pages` by the workflow
+
+## Pages
+- [Nationwide](integrations/nationwide.md): where the files come from and what breaks
+
+Related: [[projects/ukdash/ukdash]] and [[projects/05-app/05-app]] cover the same UK series. [[conventions]].
