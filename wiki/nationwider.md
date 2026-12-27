@@ -11,7 +11,7 @@ files: [DESCRIPTION, R, data-raw, .github/workflows]
 ---
 # nationwider
 
-R package on CRAN that downloads Nationwide's UK house price index workbooks as tidy tibbles.
+R package that downloads Nationwide's UK house price index workbooks as tidy tibbles. CRAN archived it on 2021-07-29 for a policy violation; install it from GitHub.
 
 ## Stack
 R, with httr, readxl, tidyr and zoo. No API key. Imports: `DESCRIPTION`.
