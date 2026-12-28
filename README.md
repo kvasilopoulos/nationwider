@@ -5,8 +5,6 @@
 
 <!-- badges: start -->
 
-[![CRAN
-status](https://www.r-pkg.org/badges/version/nationwider)](https://CRAN.R-project.org/package=nationwider)
 [![Lifecycle:
 stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)
 [![Codecov test
@@ -21,8 +19,8 @@ rectangular tidy format.
 
 ## Installation
 
-You can install the development version from
-[GitHub](https://github.com/) with:
+{nationwider} is not on CRAN. Install it from
+[GitHub](https://github.com/kvasilopoulos/nationwider) with:
 
 ``` r
 # install.packages("devtools")

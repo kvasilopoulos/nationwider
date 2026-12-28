@@ -16,7 +16,6 @@ knitr::opts_chunk$set(
 
 
 <!-- badges: start -->
-[![CRAN status](https://www.r-pkg.org/badges/version/nationwider)](https://CRAN.R-project.org/package=nationwider)
 [![Lifecycle: stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)
 [![Codecov test coverage](https://codecov.io/gh/kvasilopoulos/nationwider/branch/master/graph/badge.svg)](https://codecov.io/gh/kvasilopoulos/nationwider?branch=master)
 [![R-CMD-check](https://github.com/kvasilopoulos/nationwider/workflows/R-CMD-check/badge.svg)](https://github.com/kvasilopoulos/nationwider/actions)
@@ -27,7 +26,8 @@ been curated using tidytools and returned in a convenient rectangular tidy forma
 
 ## Installation
 
-You can install the development version from [GitHub](https://github.com/) with:
+{nationwider} is not on CRAN. Install it from
+[GitHub](https://github.com/kvasilopoulos/nationwider) with:
 
 ``` r
 # install.packages("devtools")
